@@ -2,6 +2,8 @@
 
 This repository is the official public distribution channel for **FeedNChat for Windows**.
 
+Official website: [feednchat.com](https://feednchat.com/)
+
 FeedNChat is a desktop control room for streamers that combines live activity, cross-platform chat, session history, analytics, creator workflows, and a configurable in-game HUD.
 
 > **Current channel: Preview**  
